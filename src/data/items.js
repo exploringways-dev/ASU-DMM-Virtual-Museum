@@ -11,6 +11,7 @@ export const items = [
     sourceUrl: "https://example.com",
     image: "/images/ptolemaic-king.webp",
     modelPath: "/models/ptolemaic-king.glb",
+    modelRotation: [0, 0, 0],
     pinX: 43,
     pinY: 8
   },
@@ -26,6 +27,7 @@ export const items = [
     sourceUrl: "https://example.com",
     image: "/images/khafre.webp",
     modelPath: "/models/khafre.glb",
+    modelRotation: [0, 0, 0],
     pinX: 53,
     pinY: 19
   },
@@ -41,6 +43,7 @@ export const items = [
     sourceUrl: "https://example.com",
     image: "/images/nefertiti.webp",
     modelPath: "/models/nefertiti.glb",
+    modelRotation: [0, 0, 0],
     pinX: 51,
     pinY: 41
   },
@@ -56,6 +59,7 @@ export const items = [
     sourceUrl: "https://example.com",
     image: "/images/akhenaten.webp",
     modelPath: "/models/akhenaten.glb",
+    modelRotation: [0, 0, 0],
     pinX: 65,
     pinY: 59
   },
@@ -71,6 +75,7 @@ export const items = [
     sourceUrl: "https://example.com",
     image: "/images/ramesses.webp",
     modelPath: "/models/ramesses.glb",
+    modelRotation: [0, 0, 0],
     pinX: 57,
     pinY: 90
   }

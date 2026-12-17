@@ -17,7 +17,7 @@ export default function ItemPage() {
 
   return (
     <section className="item-detail">
-      <ModelViewer modelPath={item.modelPath} />
+      <ModelViewer modelPath={item.modelPath} modelRotation={item.modelRotation} />
       <div className="item-info">
         <h1>{item.name}</h1>
         <p><strong>Date:</strong> {item.date}</p>
