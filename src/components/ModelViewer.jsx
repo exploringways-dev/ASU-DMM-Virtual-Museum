@@ -90,6 +90,8 @@ export default function ModelViewer({ modelPath, modelRotation }) {
           enablePan={false}
           onStart={() => { isDraggingRef.current = true; }}
           onEnd={() => { isDraggingRef.current = false; }}
+          maxDistance={40}
+        
         />
       </Canvas>
     </div>
