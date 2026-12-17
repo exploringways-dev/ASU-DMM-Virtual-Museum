@@ -1,18 +1,18 @@
 import { Link } from 'react-router-dom';
 
-export default function ItemCard({ item }) {
+export default function StatueCard({ Statue }) {
   return (
-    <article className="item-card">
-      {item.image ? (
-        <img src={item.image} alt={item.name} />
+    <article className="statue-card">
+      {Statue.image ? (
+        <img src={Statue.image} alt={Statue.name} />
       ) : (
         <div className="card-placeholder" aria-hidden="true" />
       )}
-      <h3>{item.name}</h3>
-      <p className="item-card-meta">
-        {item.date} · {item.material}
+      <h3>{Statue.name}</h3>
+      <p className="statue-card-meta">
+        {Statue.date} · {Statue.material}
       </p>
-      <Link to={`/item/${item.id}`} className="btn">
+      <Link to={`/Statue/${Statue.id}`} className="btn">
         View
       </Link>
     </article>

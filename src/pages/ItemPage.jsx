@@ -1,12 +1,12 @@
 import { useParams, Link } from 'react-router-dom';
-import { items } from '../data/items';
+import { Statues } from '../data/statues';
 import ModelViewer from '../components/ModelViewer';
 
-export default function ItemPage() {
+export default function StatuePage() {
   const { id } = useParams();
-  const item = items.find((entry) => entry.id === Number(id));
+  const Statue = Statues.find((entry) => entry.id === id);
 
-  if (!item) {
+  if (!Statue) {
     return (
       <section>
         <h1>Statue not found</h1>
@@ -16,17 +16,17 @@ export default function ItemPage() {
   }
 
   return (
-    <section className="item-detail">
-      <ModelViewer modelPath={item.modelPath} modelRotation={item.modelRotation} />
-      <div className="item-info">
-        <h1>{item.name}</h1>
-        <p><strong>Date:</strong> {item.date}</p>
-        <p><strong>Material:</strong> {item.material}</p>
-        <p><strong>Found at:</strong> {item.foundAt}</p>
-        <p><strong>Today:</strong> {item.today}</p>
-        <p>{item.description}</p>
+    <section className="statue-detail">
+      <ModelViewer modelPath={Statue.modelPath} modelRotation={Statue.modelRotation} />
+      <div className="statue-info">
+        <h1>{Statue.name}</h1>
+        <p><strong>Date:</strong> {Statue.date}</p>
+        <p><strong>Material:</strong> {Statue.material}</p>
+        <p><strong>Found at:</strong> {Statue.foundAt}</p>
+        <p><strong>Today:</strong> {Statue.today}</p>
+        <p>{Statue.description}</p>
         <p>
-          <a href={item.sourceUrl} target="_blank" rel="noreferrer">
+          <a href={Statue.sourceUrl} target="_blank" rel="noreferrer">
             Source
           </a>
         </p>

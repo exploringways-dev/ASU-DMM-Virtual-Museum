@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { items } from '../data/items';
+import { Statues } from '../data/statues';
 import egyptMap from '../assets/egypt-map.svg'; // match your exported filename
 
 export default function Home() {
@@ -12,19 +12,19 @@ export default function Home() {
 
       <div className="map-wrapper">
         <img src={egyptMap} alt="Map of Egypt showing statue discovery sites" />
-        {items.map((item) => (
+        {Statues.map((Statue) => (
           <Link
-            key={item.id}
-            to={`/item/${item.id}`}
+            key={Statue.id}
+            to={`/Statue/${Statue.id}`}
             className="map-pin"
-            style={{ left: `${item.pinX}%`, top: `${item.pinY}%` }}
-            title={item.name}
-            aria-label={`View ${item.name} (${item.foundAt})`}
+            style={{ left: `${Statue.pinX}%`, top: `${Statue.pinY}%` }}
+            title={Statue.name}
+            aria-label={`View ${Statue.name} (${Statue.foundAt})`}
           >
             <span className="pin-tooltip">
-              <strong>{item.name}</strong>
+              <strong>{Statue.name}</strong>
               <br />
-              <span>{item.foundAt}</span>
+              <span>{Statue.foundAt}</span>
             </span>
           </Link>
         ))}

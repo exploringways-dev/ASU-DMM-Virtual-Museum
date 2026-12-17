@@ -1,6 +1,6 @@
-export const items = [
+export const Statues = [
   {
-    id: 1,
+    id: "Ptolemaic-King-Statue",
     name: "Ptolemaic King Statue",
     date: "3rd century BC",
     era: "Ptolemaic",
@@ -16,7 +16,7 @@ export const items = [
     pinY: 8
   },
   {
-    id: 2,
+    id: "Seated-Statue-of-Khafre",
     name: "Seated Statue of Khafre",
     date: "c. 2570 BC",
     era: "Old Kingdom",
@@ -32,7 +32,7 @@ export const items = [
     pinY: 19
   },
   {
-    id: 3,
+    id: "Bust-of-Nefertiti",
     name: "Bust of Nefertiti",
     date: "c. 1345 BC",
     era: "New Kingdom",
@@ -48,7 +48,7 @@ export const items = [
     pinY: 41
   },
   {
-    id: 4,
+    id: "Colossus-of-Akhenaten",
     name: "Colossus of Akhenaten",
     date: "c. 1350 BC",
     era: "New Kingdom",
@@ -64,7 +64,7 @@ export const items = [
     pinY: 59
   },
   {
-    id: 5,
+    id: "Colossi-of-Ramesses-II",
     name: "Colossi of Ramesses II",
     date: "c. 1264 BC",
     era: "New Kingdom",

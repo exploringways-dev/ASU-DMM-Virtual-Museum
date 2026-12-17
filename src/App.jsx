@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Collection from './pages/Collection';
-import ItemPage from './pages/ItemPage';
+import StatuePage from './pages/ItemPage';
 import About from './pages/About';
 
 export default function App() {
@@ -15,7 +15,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/collection" element={<Collection />} />
-            <Route path="/item/:id" element={<ItemPage />} />
+            <Route path="/Statue/:id" element={<StatuePage />} />
             <Route path="/about" element={<About />} />
           </Routes>
         </main>

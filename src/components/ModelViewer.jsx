@@ -1,6 +1,6 @@
 import { Suspense, useRef, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { OrbitControls, useGLTF, Center, Resize, Html } from '@react-three/drei';
+import { OrbitControls, useGLTF, Center, Bounds, Html } from '@react-three/drei';
 
 function StatueModel({ modelPath, modelRotation = [0, 0, 0] }) {
   const { scene } = useGLTF(modelPath);
@@ -39,14 +39,18 @@ export default function ModelViewer({ modelPath, modelRotation }) {
             </Html>
           }
         >
-         <Resize scale={2.2}>
-            <Center>
-              <primitive object={scene} rotation={modelRotation} />
-            </Center>
-          </Resize>
+          <Bounds key={modelPath} fit clip observe margin={1.4}>
+            <StatueModel
+              modelPath={modelPath}
+              modelRotation={modelRotation}
+            />
+          </Bounds>
         </Suspense>
-        <OrbitControls makeDefault enableDamping zoomToCursor
-        minDistance={1.5} maxDistance={4}/>
+        <OrbitControls
+          makeDefault
+          enableDamping
+          enablePan={false}
+        />
       </Canvas>
     </div>
   );

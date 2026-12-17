@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { items } from '../data/items';
-import ItemCard from '../components/ItemCard';
+import { Statues } from '../data/statues';
+import StatueCard from '../components/ItemCard';
 
 export default function Collection() {
   const [filterBy, setFilterBy] = useState('All');
 
-  const materials = ['All', ...new Set(items.map((item) => item.material))];
-  const filteredItems =
+  const materials = ['All', ...new Set(Statues.map((Statue) => Statue.material))];
+  const filteredStatues =
     filterBy === 'All'
-      ? items
-      : items.filter((item) => item.material === filterBy);
+      ? Statues
+      : Statues.filter((Statue) => Statue.material === filterBy);
 
   return (
     <section>
@@ -32,8 +32,8 @@ export default function Collection() {
       </div>
 
       <div className="card-grid">
-        {filteredItems.map((item) => (
-          <ItemCard key={item.id} item={item} />
+        {filteredStatues.map((Statue) => (
+          <StatueCard key={Statue.id} Statue={Statue} />
         ))}
       </div>
     </section>
