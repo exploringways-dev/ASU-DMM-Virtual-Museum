@@ -10,11 +10,11 @@ export default function About() {
 
       <h2>OUR TEAM</h2>
       <ul>
-        <li>Ahmed</li>
-        <li>Omar</li>
-        <li>Yousuf</li>
-        <li>Farouk</li>
-        <li>Mohamed</li>
+        <li>Omar Mohamed</li>
+        <li>Mohamed Mostafa</li>
+        <li>Youssef Wael</li>
+        <li>Farouk Mohamed</li>
+        <li>Ahmed Abdullah</li>
       </ul>
 
       <h2>CREDITS</h2>
