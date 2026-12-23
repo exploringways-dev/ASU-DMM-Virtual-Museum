@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Statues } from '../data/statues';
-import egyptMap from '../assets/egypt-map.svg'; 
+import { Statues } from '../data/statues'; 
 
 export default function Home() {
   return (
@@ -11,7 +10,7 @@ export default function Home() {
       </div>
 
       <div className="map-wrapper">
-        <img src={egyptMap} alt="Map of Egypt showing statue discovery sites" />
+        <img src="/images/egypt-map.svg" alt="Map of Egypt" />
         {Statues.map((Statue) => (
           <Link
             key={Statue.id}
