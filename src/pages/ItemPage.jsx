@@ -1,6 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { Statues } from '../data/statues';
 import ModelViewer from '../components/ModelViewer';
+import ModelErrorBoundary from '../components/ModelErrorBoundary';
 
 export default function StatuePage() {
   const { id } = useParams();
@@ -17,7 +18,19 @@ export default function StatuePage() {
 
   return (
     <section className="statue-detail">
-      <ModelViewer modelPath={Statue.modelPath} modelRotation={Statue.modelRotation} />
+      <ModelErrorBoundary
+        resetKey={Statue.modelPath}
+        fallback={
+          <div className="viewer-box viewer-fallback">
+            <img src={Statue.image} alt={Statue.name} />
+          </div>
+        }
+      >
+        <ModelViewer
+          modelPath={Statue.modelPath}
+          modelRotation={Statue.modelRotation}
+        />
+      </ModelErrorBoundary>
       <div className="statue-info">
         <h1>{Statue.name}</h1>
         <p><strong>Date:</strong> {Statue.date}</p>
