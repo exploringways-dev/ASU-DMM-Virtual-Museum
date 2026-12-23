@@ -52,12 +52,6 @@ export default function About() {
           by danielpett — CC0 Public Domain via Sketchfab.
         </li>
         <li>
-          <a href="https://sketchfab.com/3d-models/placeholder-gear-d91643759d3645bf811dff22b8dac5f3" target="_blank" rel="noreferrer">
-            Placeholder
-          </a>{' '}
-          by asd11 — CC Attribution via Sketchfab.
-        </li>
-        <li>
           <a 
           href="https://sketchfab.com/3d-models/akhenaten-3d56e0c9b6d14b52a665a1c53b4060be" 
           target="_blank" 
