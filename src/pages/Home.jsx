@@ -11,6 +11,7 @@ export default function Home() {
 
       <div className="map-wrapper">
         <img src="/images/egypt-map.svg" alt="Map of Egypt" />
+          {/* Loop through each statue and render a clickable pin positioned by percentage coordinates */}
         {Statues.map((Statue) => (
           <Link
             key={Statue.id}

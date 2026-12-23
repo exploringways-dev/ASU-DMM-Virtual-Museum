@@ -8,6 +8,7 @@ import About from './pages/About';
 
 export default function App() {
   return (
+    // enables client-side routing (page changes without reloading page)
     <BrowserRouter>
       <div className="app-shell">
         <Navbar />

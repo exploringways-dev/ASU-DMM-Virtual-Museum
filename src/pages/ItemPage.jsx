@@ -4,10 +4,11 @@ import ModelViewer from '../components/ModelViewer';
 import ModelErrorBoundary from '../components/ModelErrorBoundary';
 
 export default function StatuePage() {
-  const { id } = useParams();
-  const Statue = Statues.find((entry) => entry.id === id);
+  
+  const { id } = useParams(); // Read the :id parameter from the current URL (ex: /Statue/bust-of-nefertiti)
+  const Statue = Statues.find((entry) => entry.id === id); // Find the matching statue object from the centralized data array
 
-  if (!Statue) {
+  if (!Statue) { // If no statue matches the URL ID, show a fallback instead of crashing
     return (
       <section>
         <h1>Statue not found</h1>
@@ -18,7 +19,8 @@ export default function StatuePage() {
 
   return (
     <section className="statue-detail">
-      <ModelErrorBoundary
+      {/* catches missing/failed .glb loads (3d model files) and shows the collection photo instead */}
+      <ModelErrorBoundary 
         resetKey={Statue.modelPath}
         fallback={
           <div className="viewer-box viewer-fallback">
@@ -26,12 +28,13 @@ export default function StatuePage() {
           </div>
         }
       >
+        {/* 3D viewer for the statue */}
         <ModelViewer
           modelPath={Statue.modelPath}
           modelRotation={Statue.modelRotation}
         />
       </ModelErrorBoundary>
-      <div className="statue-info">
+      <div className="statue-info"> 
         <h1>{Statue.name}</h1>
         <p><strong>Date:</strong> {Statue.date}</p>
         <p><strong>Material:</strong> {Statue.material}</p>
